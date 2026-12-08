@@ -1,0 +1,24 @@
+# Personal data (buyer-specific)
+buyer-profile/
+!buyer-profile.example/
+
+# Property research and transaction data
+properties/
+contacts/
+conversations/
+offers/
+research/
+_inbox/
+watched-properties.csv
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+
+# Claude Code local settings
+.claude/settings.local.json
+.claude/skills/
